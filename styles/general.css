@@ -1,0 +1,9 @@
+body{
+    margin: 0;
+    background-color: #200a0a;
+}
+
+.main{
+    display: grid;
+    grid-template-columns: 160px 1fr;
+}

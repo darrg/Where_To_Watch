@@ -1,0 +1,38 @@
+.sidebar{
+    position: fixed;
+    z-index: 3;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: center;
+    height: 100vh;
+    /* overflow: auto; */
+    /* border-radius: 10px; */
+    background-color: #2f0f0f;
+    /* background-color:  #3f0a48; */
+    filter: drop-shadow(3px 3px 3px #140606);
+    overflow-y: scroll;
+    width: 115px;
+    scrollbar-width: thin;
+    scrollbar-color: #2f0f0f #2f0f0f;
+}
+
+.subscription-logos{
+    margin: 12.5%;
+    max-height: 100%;
+    max-width: 75%;
+}
+
+.sub-button-image{
+    margin-top: 8px;
+    width: 100%;
+    filter: drop-shadow(2px 2px 5px #140606);
+}
+
+input[type="checkbox"]{
+    display: none;
+}
+
+input[type="checkbox"]:checked + img {
+    box-sizing: border-box;
+    border: 3px solid rgb(255, 0, 0);
+}

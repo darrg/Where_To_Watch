@@ -1,0 +1,41 @@
+.poster-grid{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 162px 2vw;
+    width: 91.5vw;
+    /* background-color: red; */
+    margin-left: 115px;
+    
+}
+.posters{
+    /* display: grid;
+    width: 84vw;
+    grid-template-columns: repeat(auto-fit, minmax(160px,1fr));
+    gap: 2px; */
+    display: flex;
+    height: 100vh;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    width: 84vw;
+    /* background-color: blue; */
+}
+.movie-poster{
+    margin: 0px 3px 3px 3px;
+    /* max-width: 16.875rem; */
+    /* filter: drop-shadow(2px 2px 5px #140606); */
+
+    max-width: 319px;
+    width: 24%;
+    min-width: 160px;
+}
+
+.movie-poster img{
+    box-shadow: 2px 2px 5px #140606;
+    object-fit: cover;
+    width: 100%;
+    aspect-ratio: 9/16;
+}
